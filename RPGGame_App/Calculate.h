@@ -12,7 +12,7 @@ struct DamageResult
 class Calculate
 {
 public:
-	inline DamageResult CalculateDamage(int actATK, float eversionRate, int targetDEF);
+	DamageResult CalculateDamage(int actATK, float eversionRate, int targetDEF);
 
 };
 

@@ -1,6 +1,6 @@
 #include "Calculate.h"
 
-inline DamageResult Calculate::CalculateDamage(int actATK, float eversionRate, int targetDEF)
+DamageResult Calculate::CalculateDamage(int actATK, float eversionRate, int targetDEF)
 {
 	//	先に回避率を計算し、回避された場合はダメージを０にする
 	static std::random_device seed;		// 乱数シードの作成

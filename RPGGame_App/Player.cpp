@@ -20,3 +20,15 @@ void Player::MagicAttack()
 	std::cout << name << "!の魔法攻撃！" << std::endl;
 	std::cout << attack << "ダメージ与えた！" << std::endl;
 };
+
+void Player::UseItem()
+{
+	std::cout << name << "はアイテムを使用した！" << std::endl;
+	std::cout << "HPが50回復した！" << std::endl << std::endl;
+
+	hp += 50;
+	if (hp > MAX_HP)
+	{
+		hp = MAX_HP;
+	}
+};

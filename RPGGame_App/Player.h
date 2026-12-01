@@ -59,4 +59,8 @@ public:
 	/// </summary>
 	void MagicAttack();
 
+	/// <summary>
+	/// アイテムを使用する
+	/// </summary>
+	void UseItem();
 };

@@ -1,17 +1,16 @@
 #include "Player.h"
 
-Player::Player() {};
 
 void Player::SwordAttack()
 {
 	std::cout << data.name << "の剣攻撃！" << std::endl;
-	std::cout << data.attack << "ダメージ与えた！" << std::endl;
+	std::cout << data.atk << "ダメージ与えた！" << std::endl;
 };
 
 void Player::MagicAttack()
 {
 	std::cout << data.name << "の魔法攻撃！" << std::endl;
-	std::cout << data.magicAttack << "ダメージ与えた！" << std::endl;
+	std::cout << data.magicAtk << "ダメージ与えた！" << std::endl;
 };
 
 void Player::TakeDamage(int damage)

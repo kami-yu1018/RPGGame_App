@@ -123,6 +123,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Calculate.cpp" />
     <ClCompile Include="Player.cpp" />
     <ClCompile Include="InGame.cpp" />
     <ClCompile Include="KeyInput.cpp" />
@@ -133,6 +134,7 @@
     <ClCompile Include="Title.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Calculate.h" />
     <ClInclude Include="InGame.h" />
     <ClInclude Include="KeyInput.h" />
     <ClInclude Include="Menu.h" />

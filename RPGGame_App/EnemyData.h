@@ -3,9 +3,9 @@
 // 敵のステータス
 struct EnemyData
 {
-	const char Name[256];	// 名前	
-	int HP;					// HP
-	int ATK;				// 攻撃
-	int MP;					// MP
-	int EVA;				// 回避
+	const char name[256];	// 名前	
+	int hp;					// HP
+	int atk;				// 攻撃
+	int mp;					// MP
+	int eva;				// 回避
 };

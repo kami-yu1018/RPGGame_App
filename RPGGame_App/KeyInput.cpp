@@ -1,45 +1,44 @@
-#include"KeyInput.h"
-#include<Windows.h>
+#include "KeyInput.h"
+#include <Windows.h>
 
-void KeyInput::Updata()
+char KeyInput::keyinput()
 {
-	oldEnterKey = nowEnterKey;
-	nowEnterKey = GetKeyState(VK_RETURN);
+    // キーの番号を調べる
+    for (int i = 0; i < 256; i++)
+    {
+        // キーが押された瞬間か確認する
+        if (GetAsyncKeyState(i) & 0x0001)
+        {
+            return (char)i;
+        }
+    }
 
-	oldUpKey = nowUpKey;
-	nowUpKey = GetKeyState(VK_UP);
-
-	oldDownKey = nowDownKey;
-	nowDownKey = GetKeyState(VK_DOWN);
-
-	oldRightKey = nowRightKey;
-	nowRightKey = GetKeyState(VK_RIGHT);
-
-	oldLeftKey = nowLeftKey;
-	nowLeftKey = GetKeyState(VK_LEFT);
+    // キーが押されていない
+    return '\0';
 }
 
-int KeyInput::PushEnterKey()
+char KeyInput::ReadValidKey(const char* validKeys)
 {
-	return nowEnterKey = 1 && !oldEnterKey;
+    while (true)
+    {
+        // キー入力を取得する
+        char key = keyinput();
+
+        // 入力されたキーが有効か確認する
+        for (int i = 0; validKeys[i] != '\0'; i++)
+        {
+            if (key == validKeys[i])
+            {
+                return key;
+            }
+        }
+    }
 }
 
-int KeyInput::PushUpKey()
-{
-	return nowUpKey = 1 && !oldUpKey;
-}
-
-int KeyInput::PushDownKey()
-{
-	return nowDownKey = 1 && !oldDownKey;
-}
-
-int KeyInput::PushRightKey()
-{
-	return nowRightKey = 1 && !oldRightKey;
-}
-
-int KeyInput::PushLeftKey()
-{
-	return nowLeftKey = 1 && !oldLeftKey;
-}
+/*
+* 使い方
+* char input = key.ReadValidKey("123");
+* のように("123")使いたいキーを宣言して
+* if (input == '1')
+* のように使えばよい
+*/

@@ -1,6 +1,11 @@
 #pragma once
 
 #include "SceneBase.h"
+#include "KeyInput.h"
+#include "InGame.h"
+#include "Title.h"
+#include "Menu.h"
+#include "Result.h"
 
 class SceneManager : public SceneBase
 {
@@ -14,6 +19,13 @@ private:
 			RESULT,
 		};
 		SceneType select_scene; //現在のシーンタイプ
+
+		Title title; //タイトルシーン
+		Menu menu; //メニューシーン
+		InGame inGame; //ゲームシーン
+		Result result; //リザルトシーン
+		KeyInput keyInput; //キー入力クラス
+
 
 public:
 		//初期化

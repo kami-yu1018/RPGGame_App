@@ -1,4 +1,4 @@
-#include "ScneManager.h"
+#include "SceneManager.h"
 
 
 

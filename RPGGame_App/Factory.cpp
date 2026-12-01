@@ -5,13 +5,13 @@
 // 敵データテーブルの定義
 const EnemyData Factory::EnemyTable[] =
 {
-	{}
+	{1, "Enemy1", 100, 10, 50, 0.1f}
 };
 
 //	プレイヤーデータテーブルの定義
 const PlayerData Factory::PlayerTable[] =
 {
-
+	{1, "Player1", 100, 100, 10, 5, 5, 50, 0.05f }
 };
 
 // データテーブルサイズの計測

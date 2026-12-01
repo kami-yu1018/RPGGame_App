@@ -7,6 +7,7 @@ struct EnemyData
 	const char name[256];	// –¼‘O	
 	int hp;					// HP
 	int atk;				// UŒ‚
+	int def;				// –hŒä
 	int mp;					// MP
 	float eva;				// ‰ñ”ğ
 };

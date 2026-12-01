@@ -17,22 +17,27 @@ struct PlayerData
 	/// Å‘åHP
 	/// </summary>
 	const int maxHp;
-	
+
 	/// <summary>
 	/// HP
 	/// </summary>
 	int hp;
-	
+
 	/// <summary>
 	/// UŒ‚—Í
 	/// </summary>
-	int attack;
-	
+	int atk;
+
+	/// <summary>
+	/// –hŒä—Í
+	/// </summary>
+	int def;
+
 	/// <summary>
 	/// –‚—Í
 	/// </summary>
-	int magicAttack;
-	
+	int magicAtk;
+
 	/// <summary>
 	/// ƒ}ƒi
 	/// </summary>

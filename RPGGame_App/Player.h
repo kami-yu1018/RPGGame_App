@@ -15,10 +15,9 @@ public:
 	/// </summary>
 	PlayerData data;
 
-	/// <summary>
-	/// コンストラクタ
-	/// </summary>
-	Player();
+	Player(const PlayerData& data)
+		:data(data) {
+	};
 
 	/// <summary>
 	/// 剣攻撃

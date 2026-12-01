@@ -32,9 +32,9 @@ void FealdModel::IdGoal()
 }
 
 // ƒƒ\ƒbƒh
-void FealdModel::CheckEncounter()
+void FealdModel::CheckEncounter(std::string name)
 {
-
+    enemyName = name;
 }
 
 // •`‰æ

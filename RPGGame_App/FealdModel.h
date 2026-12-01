@@ -26,7 +26,7 @@ public:
 	void IdGoal();
 
 	// ƒƒ\ƒbƒh
-	void CheckEncounter();
+	void CheckEncounter(std::string name);
 
 	// •`‰æ
 	void Draw();

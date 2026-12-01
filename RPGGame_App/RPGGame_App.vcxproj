@@ -126,6 +126,7 @@
     <ClCompile Include="Factory.cpp" />
     <ClCompile Include="FealdModel.cpp" />
     <ClCompile Include="Calculate.cpp" />
+    <ClCompile Include="Item.cpp" />
     <ClCompile Include="Player.cpp" />
     <ClCompile Include="InGame.cpp" />
     <ClCompile Include="KeyInput.cpp" />
@@ -140,6 +141,7 @@
     <ClInclude Include="FealdModel.h" />
     <ClInclude Include="Calculate.h" />
     <ClInclude Include="InGame.h" />
+    <ClInclude Include="Item.h" />
     <ClInclude Include="KeyInput.h" />
     <ClInclude Include="Menu.h" />
     <ClInclude Include="Result.h" />

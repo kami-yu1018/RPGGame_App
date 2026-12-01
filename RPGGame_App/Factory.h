@@ -1,4 +1,6 @@
 #pragma once
+#include"PlayerData.h"
+#include"EnemyData.h"
 
 class Enemy;
 class Player;

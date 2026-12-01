@@ -14,8 +14,4 @@ public:
 		: Data(data)
 	{
 	}
-
-	void attack();
-
-	void takeDamage(int damage);
 };

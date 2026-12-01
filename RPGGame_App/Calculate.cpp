@@ -22,3 +22,8 @@ inline DamageResult Calculate::CalculateDamage(int actATK, float eversionRate, i
 	}
 
 }
+/*
+使い方
+関数呼び出し時、引数に（攻撃側の攻撃力、ターゲットの回避率、ターゲットの防御力）を入れる
+ダメージ計算の結果、ダメージと回避されたかどうかの情報を返す
+*/

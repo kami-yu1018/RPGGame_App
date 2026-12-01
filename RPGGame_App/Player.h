@@ -40,5 +40,5 @@ public:
 	/// <summary>
 	/// ‰ñ”ð
 	/// </summary>
-	void Escape();
+	bool Escape() const;
 };

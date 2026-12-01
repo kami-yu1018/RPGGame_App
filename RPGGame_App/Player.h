@@ -1,0 +1,44 @@
+#pragma once
+#include <iostream>
+#include <string>
+#include "PlayerData.h"
+
+/// <summary>
+/// プレイヤークラス
+/// </summary>
+class Player
+{
+public:
+
+	/// <summary>
+	/// インスタンス生成
+	/// </summary>
+	PlayerData data;
+
+	/// <summary>
+	/// コンストラクタ
+	/// </summary>
+	Player();
+
+	/// <summary>
+	/// 剣攻撃
+	/// </summary>
+	void SwordAttack();
+
+	/// <summary>
+	/// 魔法攻撃
+	/// </summary>
+	void MagicAttack();
+
+	void TakeDamage(int damage);
+
+	/// <summary>
+	/// アイテムを使用する
+	/// </summary>
+	void UseItem();
+
+	/// <summary>
+	/// 回避
+	/// </summary>
+	bool Escape() const;
+};

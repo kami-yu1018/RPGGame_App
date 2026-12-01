@@ -10,6 +10,11 @@ struct PlayerData
 	/// –¼‘O
 	/// </summary>
 	std::string name = "";
+
+	/// <summary>
+	/// Å‘åHP
+	/// </summary>
+	const int maxHp = 100;
 	
 	/// <summary>
 	/// HP

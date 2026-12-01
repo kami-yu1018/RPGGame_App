@@ -28,16 +28,24 @@ void Player::TakeDamage(int damage)
 
 void Player::UseItem()
 {
-	std::cout << data.name << "はアイテムを使用した！" << std::endl;
-	std::cout << "HPが50回復した！" << std::endl << std::endl;
+    // 最大HPまで、あといくつ回復できるか
+    int canheal = data.maxHp - data.hp;
+    if (canheal <= 0)
+    {
+        return;
+    }
 
-	data.hp += 50;
+    int heal = 50;
+    if (heal > canheal)
+    {
+        heal = canheal;
+    }
 
-	if (data.hp > 100)
-	{
-		data.hp = 100;
-	}
-};
+    data.hp += heal;
+
+    std::cout << data.name << "はアイテムを使用した！\n";
+    std::cout << "HPが" << heal << "回復した！\n";
+}
 
 bool Player::Escape() const
 {

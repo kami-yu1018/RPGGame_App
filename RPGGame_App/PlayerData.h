@@ -1,14 +1,33 @@
 #pragma once
 #include <string>
 
+/// <summary>
+/// プレイヤーデータ構造体
+/// </summary>
 struct PlayerData
 {
-	std::string name;
-	int hp;
-	int attack;
-	int magicAttack;
-	int mp;
-	//PlayerData(std::string playerName, int playerHp, int playerAttack, int playerMagicAttack, int playerMp)
-	//	: name(playerName), hp(playerHp), attack(playerAttack), magicAttack(playerMagicAttack), mp(playerMp) {
-	//}
+	/// <summary>
+	/// 名前
+	/// </summary>
+	std::string name = "";
+	
+	/// <summary>
+	/// HP
+	/// </summary>
+	int hp = -1;
+	
+	/// <summary>
+	/// 攻撃力
+	/// </summary>
+	int attack = -1;
+	
+	/// <summary>
+	/// 魔力
+	/// </summary>
+	int magicAttack = -1;
+	
+	/// <summary>
+	/// マナ
+	/// </summary>
+	int mp = -1;
 };

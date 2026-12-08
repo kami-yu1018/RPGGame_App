@@ -1,4 +1,5 @@
 #include "SceneManager.h"
+#include"GameState.h"
 
 //	コンストラクタ作動時にcurrentStateを初期化することでChangeStateを呼び出す必要をなくす
 SceneManager::SceneManager(std::unique_ptr<GameState>initialState)

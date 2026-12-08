@@ -10,8 +10,7 @@ void FieldModel::Initialize()
     // 敵と会う確率
     isEncoun = 20;
 
-    // 乱数の種を今の時刻にする（起動ごとに順番が変わる）
-    srand((unsigned int)time(nullptr));
+  
 }
 
 // マップ移動処理

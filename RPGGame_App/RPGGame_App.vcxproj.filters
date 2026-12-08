@@ -4,7 +4,6 @@
     <ClCompile Include="FieldModel.cpp" />
     <ClCompile Include="Factory.cpp" />
     <ClCompile Include="Calculate.cpp" />
-    <ClCompile Include="FieldView.cpp" />
     <ClCompile Include="Player.cpp" />
     <ClCompile Include="InGame.cpp" />
     <ClCompile Include="KeyInput.cpp" />
@@ -13,11 +12,11 @@
     <ClCompile Include="RPGGame_App.cpp" />
     <ClCompile Include="SceneManager.cpp" />
     <ClCompile Include="Title.cpp" />
+    <ClCompile Include="Enemy.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="FieldModel.h" />
     <ClInclude Include="Calculate.h" />
-    <ClInclude Include="FieldView.h" />
     <ClInclude Include="Factory.h" />
     <ClInclude Include="InGame.h" />
     <ClInclude Include="Item.h" />

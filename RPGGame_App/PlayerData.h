@@ -1,38 +1,50 @@
 #pragma once
-#include <string>
+
 
 /// <summary>
 /// プレイヤーデータ構造体
 /// </summary>
 struct PlayerData
 {
+
+	int ID;
 	/// <summary>
 	/// 名前
 	/// </summary>
-	std::string name = "";
+	const char name[256];
 
 	/// <summary>
 	/// 最大HP
 	/// </summary>
-	const int maxHp = 100;
-	
+	const int maxHp;
+
 	/// <summary>
 	/// HP
 	/// </summary>
-	int hp = -1;
-	
+	int hp;
+
 	/// <summary>
 	/// 攻撃力
 	/// </summary>
-	int attack = -1;
-	
+	int atk;
+
+	/// <summary>
+	/// 防御力
+	/// </summary>
+	int def;
+
 	/// <summary>
 	/// 魔力
 	/// </summary>
-	int magicAttack = -1;
-	
+	int magicAtk;
+
 	/// <summary>
 	/// マナ
 	/// </summary>
-	int mp = -1;
+	int mp;
+
+	/// <summary>
+	/// 回避率
+	/// </summary>
+	float eva;
 };

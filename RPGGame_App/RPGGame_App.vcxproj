@@ -123,7 +123,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="FealdModel.cpp" />
+    <ClCompile Include="FieldModel.cpp" />
     <ClCompile Include="Calculate.cpp" />
     <ClCompile Include="Player.cpp" />
     <ClCompile Include="InGame.cpp" />
@@ -135,7 +135,7 @@
     <ClCompile Include="Title.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="FealdModel.h" />
+    <ClInclude Include="FieldModel.h" />
     <ClInclude Include="Calculate.h" />
     <ClInclude Include="InGame.h" />
     <ClInclude Include="KeyInput.h" />

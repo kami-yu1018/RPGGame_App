@@ -1,7 +1,7 @@
 #pragma once
 #include <string>
 
-class FealdModel
+class FieldModel
 {
 private:
 
@@ -11,25 +11,23 @@ private:
 	// Å‘åŠK‘wA“r’†‚Å•Ï‚í‚ç‚È‚¢‚æ‚¤‚Éconst‚Å’è‹`
 	const int MAX_FLOOR = 10;
 
-	// “G‚Ì–¼‘O
-	std::string enemyName;
+	bool isEncountered; // “G‚Æ‘˜‹ö‚µ‚½‚©‚Ç‚¤‚©‚Ìƒtƒ‰ƒO
+
+	bool IsIdGoal; // ŠK‘w“¥”j”»’è‚Ìƒtƒ‰ƒO
 
 public:
 
 	// ‰Šú‰»
 	void Initialize();
 
-	// ŠK‘w“¥”j”»’è
+	// ƒ}ƒbƒvˆÚ“®ˆ—
 	void move();
 
+	// ŠK‘w“Ë”j”»’è
+	bool IdGoal();
+
 	// “GƒGƒ“ƒJƒEƒ“ƒg”»’è
-	void IdGoal();
-
-	// ƒƒ\ƒbƒh
-	void CheckEncounter(std::string name);
-
-	// •`‰æ
-	void Draw();
+	bool CheckEncounter();
 
 	// Œ»İ‚ÌŠK‘w‚ğæ“¾
 	int GetFloor();

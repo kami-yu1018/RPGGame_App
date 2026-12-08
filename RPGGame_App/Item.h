@@ -1,21 +1,19 @@
 #pragma once
 #include <string>
 
-class Player;
-
-class Item
+enum class ItemType
 {
-public:
+	HP_RECOVERY,
+	MP_RECOVERY,
+	GET_WEAPON,
+	GET_MAGIC,
+	GET_BUFF,
+	GET_DEBUFF
+};
 
-
-	void HealHP(Player& player, int amount);
-
-	
-	void HealMana(Player& player, int amount);
-
-
-	void BoostAttack(Player& player, int amount);
-
-
-	void BoostMagic(Player& player, int amount);
+struct Item
+{
+	std::string name;
+	ItemType type;
+	int value;
 };

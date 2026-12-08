@@ -51,13 +51,8 @@ bool Player::UseItem(const Item& item, Enemy* target = nullptr)
 		data.mp += item.value;
 		return true;
 
-	case ItemType::GET_WEAPON:
-
-
-	case ItemType::GET_MAGIC:
-
-
 	case ItemType::GET_BUFF:
+
 		if(attackBuffActive)
 		{
 			return false;
@@ -65,6 +60,7 @@ bool Player::UseItem(const Item& item, Enemy* target = nullptr)
 		attackBuffActive = true;
 
 	case ItemType::GET_DEBUFF:
+
 		if (target == nullptr)
 		{
 			return false;

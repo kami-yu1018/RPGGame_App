@@ -31,6 +31,10 @@ public:
 	/// </summary>
 	void MagicAttack();
 
+	/// <summary>
+	/// ダメージを受ける
+	/// </summary>
+	/// <param name="damage">受けるダメージ量</param>
 	void TakeDamage(int damage);
 
 	/// <summary>

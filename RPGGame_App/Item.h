@@ -1,6 +1,7 @@
 #pragma once
 #include <string>
 
+//　/ アイテムの種類
 enum class ItemType
 {
 	HP_RECOVERY,
@@ -11,6 +12,7 @@ enum class ItemType
 	GET_DEBUFF
 };
 
+//　アイテムの構造体
 struct Item
 {
 	std::string name;

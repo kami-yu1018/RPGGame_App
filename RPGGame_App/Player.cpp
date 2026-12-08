@@ -49,9 +49,20 @@ bool Player::UseItem(const Item& item)
 		data.mp += item.value;
 		return true;
 
-	default:
-		return false;
+	case ItemType::GET_WEAPON:
+
+
+	case ItemType::GET_MAGIC:
+
+
+	case ItemType::GET_BUFF:
+
+
+	case ItemType::GET_DEBUFF:
+
+
 	}
+	return false;
 }
 
 bool Player::Escape() const

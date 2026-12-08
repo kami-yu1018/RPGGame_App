@@ -69,7 +69,7 @@ bool Player::UseItem(const Item& item, Enemy* target = nullptr)
 		{
 			return false;
 		}
-
+		return target->ApplyDamageDebuff();
 	}
 	return false;
 }

@@ -3,6 +3,7 @@
 #include <string>
 #include "PlayerData.h"
 #include "Item.h"
+#include "Enemy.h"
 
 /// <summary>
 /// プレイヤークラス
@@ -40,7 +41,7 @@ public:
 	/// <summary>
 	/// アイテムを使用する
 	/// </summary>
-	bool UseItem(const Item& item);
+	bool UseItem(const Item& item, Enemy* target = nullptr);
 
 	/// <summary>
 	/// 回避

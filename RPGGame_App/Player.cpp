@@ -28,7 +28,7 @@ void Player::TakeDamage(int damage)
 	}
 };
 
-bool Player::UseItem(const Item& item)
+bool Player::UseItem(const Item& item, Enemy* target = nullptr)
 {
 	switch (item.type)
 	{
@@ -65,7 +65,10 @@ bool Player::UseItem(const Item& item)
 		attackBuffActive = true;
 
 	case ItemType::GET_DEBUFF:
-
+		if (target == nullptr)
+		{
+			return false;
+		}
 
 	}
 	return false;

@@ -1,5 +1,5 @@
 #pragma once
-#include <string>
+#include"KeyInput.h"
 
 class FieldModel
 {
@@ -11,9 +11,11 @@ private:
 	// 最大階層、途中で変わらないようにconstで定義
 	const int MAX_FLOOR = 10;
 
-	bool isEncountered; // 敵と遭遇したかどうかのフラグ
+	int isEncoun = 70; // 敵と遭遇したかどうかのフラグ
 
 	bool IsIdGoal; // 階層踏破判定のフラグ
+
+	KeyInput key; // キー入力クラスのインスタンス
 
 public:
 

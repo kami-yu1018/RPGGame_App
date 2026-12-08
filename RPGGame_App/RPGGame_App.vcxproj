@@ -123,6 +123,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Ending.cpp" />
     <ClCompile Include="Factory.cpp" />
     <ClCompile Include="FealdModel.cpp" />
     <ClCompile Include="Calculate.cpp" />
@@ -136,6 +137,7 @@
     <ClCompile Include="Title.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Ending.h" />
     <ClInclude Include="Factory.h" />
     <ClInclude Include="FealdModel.h" />
     <ClInclude Include="Calculate.h" />

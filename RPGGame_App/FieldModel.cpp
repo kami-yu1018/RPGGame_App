@@ -22,24 +22,6 @@ void FieldModel::move()
 
     // Ÿ‚ÌŠK‘w‚Öi‚Ş
     floor++;
-
-	char input = key.ReadValidKey("WASD");
-
-    if(input == 'W') 
-    {
-        // ã‚ÉˆÚ“®
-        isEncoun += 5;
-    } else if(input == 'A') {
-        // ¶‚ÉˆÚ“®
-        isEncoun += 5;
-    } else if(input == 'S') {
-        // ‰º‚ÉˆÚ“®
-        isEncoun += 5;
-    } else if(input == 'D') {
-        // ‰E‚ÉˆÚ“®
-        isEncoun += 5;
-	}
-   
 }
 
 // ŠK‘w“¥”j”»’è

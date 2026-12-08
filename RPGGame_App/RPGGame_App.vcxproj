@@ -139,6 +139,7 @@
     <ClInclude Include="Factory.h" />
     <ClInclude Include="FealdModel.h" />
     <ClInclude Include="Calculate.h" />
+    <ClInclude Include="GameState.h" />
     <ClInclude Include="InGame.h" />
     <ClInclude Include="KeyInput.h" />
     <ClInclude Include="Menu.h" />

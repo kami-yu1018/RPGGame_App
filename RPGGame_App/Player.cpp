@@ -1,4 +1,6 @@
 #include "Player.h"
+#include <algorithm>
+#include <cstdlib>
 
 Player::Player() {};
 
@@ -56,7 +58,11 @@ bool Player::UseItem(const Item& item)
 
 
 	case ItemType::GET_BUFF:
-
+		if(attackBuffActive)
+		{
+			return false;
+		}
+		attackBuffActive = true;
 
 	case ItemType::GET_DEBUFF:
 

@@ -46,4 +46,11 @@ public:
 	/// ‰ñ”ğ
 	/// </summary>
 	bool Escape() const;
+
+private:
+
+	/// <summary>
+	/// UŒ‚ƒoƒt‚ª—LŒø‚©‚Ç‚¤‚©
+	/// </summary>
+	bool attackBuffActive = false;
 };

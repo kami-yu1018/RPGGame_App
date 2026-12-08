@@ -123,10 +123,10 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Enemy.cpp" />
     <ClCompile Include="FieldModel.cpp" />
     <ClCompile Include="Factory.cpp" />
     <ClCompile Include="Calculate.cpp" />
-    <ClCompile Include="FieldView.cpp" />
     <ClCompile Include="Player.cpp" />
     <ClCompile Include="InGame.cpp" />
     <ClCompile Include="KeyInput.cpp" />
@@ -139,7 +139,6 @@
   <ItemGroup>
     <ClInclude Include="FieldModel.h" />
     <ClInclude Include="Calculate.h" />
-    <ClInclude Include="FieldView.h" />
     <ClInclude Include="Factory.h" />
     <ClInclude Include="InGame.h" />
     <ClInclude Include="Item.h" />

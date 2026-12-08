@@ -2,6 +2,7 @@
 #include <iostream>
 #include <string>
 #include "PlayerData.h"
+#include "Item.h"
 
 /// <summary>
 /// プレイヤークラス
@@ -35,7 +36,7 @@ public:
 	/// <summary>
 	/// アイテムを使用する
 	/// </summary>
-	void UseItem();
+	bool UseItem(const Item& item);
 
 	/// <summary>
 	/// 回避

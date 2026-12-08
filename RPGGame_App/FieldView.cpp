@@ -1,8 +1,11 @@
 #include"FieldView.h"
 #include <iostream>
 
-void FieldView::DrawMap()
+void FieldView::DrawMap(int playerX, int playerY)
 {
+    // 最初に全部クリア
+    std::system("cls");
+
 	std::cout << "現在の階層を描画します。" << std::endl;
 
     // マップ描画処理

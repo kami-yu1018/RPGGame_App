@@ -13,11 +13,9 @@ class FieldView
         "**********"
     };
 
-	int playerX = 1;
-	int playerY = 1;
-
 public:
 
 	// ƒ}ƒbƒv•`‰æ
-	void DrawMap();
+	void DrawMap(int playerX,int playerY);
+
 };

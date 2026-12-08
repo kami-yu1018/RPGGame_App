@@ -36,7 +36,7 @@ void BattleView::DrawText_Action(std::string playerName, int damage)
 }
 
 
-void BattleView::DrawText_ItemUse(std::string playerName, const Item& item)
+void BattleView::DrawText_ItemUse(std::string playerName, const Enemy& enemy, const Item& item)
 {
 	std::cout << playerName << "は" << item.name << "を使った！" << std::endl;
 
@@ -58,7 +58,7 @@ void BattleView::DrawText_ItemUse(std::string playerName, const Item& item)
 			std::cout << playerName << "はバフを受けた！" << std::endl;
 			break;
 		case ItemType::GET_DEBUFF:
-			std::cout << playerName << "はデバフを受けた！" << std::endl;
+			std::cout << enemy.Data.name << "はデバフを受けた！" << std::endl;
 			break;
 	}
 }

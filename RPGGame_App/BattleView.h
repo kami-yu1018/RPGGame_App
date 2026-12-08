@@ -11,7 +11,7 @@ public:
 
 	int DrawText_PlayerSelect(std::string playerName);
 	void DrawText_Action(std::string playerName, int damage);
-	void DrawText_ItemUse(std::string playerName, const Item& item);
+	void DrawText_ItemUse(std::string playerName, const Enemy& enemy, const Item& item);
 	void DrawText(std::string text);
 	void DrawText_Dead(std::string playerName);
 	void DrawText_BattleResult(bool isPlayerAlive, bool isEnemyAlive);

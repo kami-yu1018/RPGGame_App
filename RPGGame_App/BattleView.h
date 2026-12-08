@@ -9,9 +9,10 @@ class BattleView
 {
 public:
 
-	void DrawText_Command(char playerName);
-	void DrawText_Action(char playerName, int damage);
-	void DrawText(char text);
-	void DrawText_Dead(char playerName);
+	int DrawText_PlayerSelect(std::string playerName);
+	void DrawText_Action(std::string playerName, int damage);
+	void DrawText_ItemUse(std::string playerName, const Item& item);
+	void DrawText(std::string text);
+	void DrawText_Dead(std::string playerName);
 	void DrawText_BattleResult(bool isPlayerAlive, bool isEnemyAlive);
 };

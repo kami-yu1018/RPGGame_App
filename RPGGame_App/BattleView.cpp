@@ -1,36 +1,76 @@
 #include "BattleView.h"
 
 //　プレイヤーの名前を入力する関数
-void BattleView::DrawText_Command(char playerName)
+int BattleView::DrawText_PlayerSelect(std::string playerName)
 {
-	std::cout << "プレイヤーの名前はどうする？" << std::endl << std::endl;
+	std::cout << "プレイヤーを選んでください" << std::endl << std::endl;
 
-	std::cout << "プレイヤーの名前を入力してください: ";
-	std::cin >> playerName;
+	std::cout << "１：スティーブ（剣士）" << std::endl;
+	std::cout << "２：アレックス（魔法使い）" << std::endl;
 
-	std::cout << "プレイヤーの名前は " << playerName << " です。" << std::endl << std::endl;
+	std::cout << "番号を入力してください：";
+
+	int choice = 0;
+	if(!(std::cin >> choice) || (choice != 1 && choice != 2))
+	{
+		std::cout << "１か２を入力してください" << std::endl << std::endl;
+	}
+
+	playerName = "スティーブ";
+	if(choice == 2)
+	{
+		playerName = "アレックス";
+	}
+
+	std::cout << "あなたは" << playerName << "を選びました" << std::endl << std::endl;
 }
 
 //　戦闘中のアクションを表示する関数
-void BattleView::DrawText_Action(char playerName, int damage)
+void BattleView::DrawText_Action(std::string playerName, int damage)
 {
 	std::cout << playerName << "の攻撃！" << std::endl;
 	std::cout << "敵に " << damage << " のダメージを与えた！" << std::endl << std::endl;
 
 	std::cout << "敵の攻撃！" << std::endl;
 	std::cout << playerName << "は" << damage << " ダメージを受けた！" << std::endl << std::endl;
+}
 
-	std::cout << playerName << "はアイテムを使用した" << std::endl;
+
+void BattleView::DrawText_ItemUse(std::string playerName, const Item& item)
+{
+	std::cout << playerName << "は" << item.name << "を使った！" << std::endl;
+
+	switch (item.type)
+	{
+		case ItemType::HP_RECOVERY:
+			std::cout << playerName << "のHPが" << item.value << "回復した！" << std::endl;
+			break;
+		case ItemType::MP_RECOVERY:
+			std::cout << playerName << "のMPが" << item.value << "回復した！" << std::endl;
+			break;
+		case ItemType::GET_WEAPON:
+			std::cout << playerName << "は新しい武器を手に入れた！" << std::endl;
+			break;
+		case ItemType::GET_MAGIC:
+			std::cout << playerName << "は新しい魔法を手に入れた！" << std::endl;
+			break;
+		case ItemType::GET_BUFF:
+			std::cout << playerName << "はバフを受けた！" << std::endl;
+			break;
+		case ItemType::GET_DEBUFF:
+			std::cout << playerName << "はデバフを受けた！" << std::endl;
+			break;
+	}
 }
 
 //　任意テキストを表示する関数
-void BattleView::DrawText(char text)
+void BattleView::DrawText(std::string text)
 {
 	std::cout << text << std::endl;
 }
 
 //　プレイヤーが倒れたことを表示する関数
-void BattleView::DrawText_Dead(char playerName)
+void BattleView::DrawText_Dead(std::string playerName)
 {
 	std::cout << playerName << "は倒れた..." << std::endl << std::endl;
 }

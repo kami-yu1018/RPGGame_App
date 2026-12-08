@@ -125,7 +125,6 @@
   <ItemGroup>
     <ClCompile Include="FieldModel.cpp" />
     <ClCompile Include="Factory.cpp" />
-    <ClCompile Include="FealdModel.cpp" />
     <ClCompile Include="Calculate.cpp" />
     <ClCompile Include="FieldView.cpp" />
     <ClCompile Include="Player.cpp" />
@@ -142,8 +141,6 @@
     <ClInclude Include="Calculate.h" />
     <ClInclude Include="FieldView.h" />
     <ClInclude Include="Factory.h" />
-    <ClInclude Include="FealdModel.h" />
-   
     <ClInclude Include="InGame.h" />
     <ClInclude Include="Item.h" />
     <ClInclude Include="KeyInput.h" />

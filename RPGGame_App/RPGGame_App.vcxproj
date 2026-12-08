@@ -141,6 +141,7 @@
     <ClInclude Include="Calculate.h" />
     <ClInclude Include="GameState.h" />
     <ClInclude Include="InGame.h" />
+    <ClInclude Include="Item.h" />
     <ClInclude Include="KeyInput.h" />
     <ClInclude Include="Menu.h" />
     <ClInclude Include="Result.h" />

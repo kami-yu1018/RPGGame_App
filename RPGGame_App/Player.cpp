@@ -1,4 +1,6 @@
 #include "Player.h"
+#include <algorithm>
+#include <cstdlib>
 
 
 void Player::SwordAttack()
@@ -25,25 +27,46 @@ void Player::TakeDamage(int damage)
 	}
 };
 
-void Player::UseItem()
+bool Player::UseItem(const Item& item, Enemy* target = nullptr)
 {
-    // 最大HPまで、あといくつ回復できるか
-    int canheal = data.maxHp - data.hp;
-    if (canheal <= 0)
-    {
-        return;
-    }
+	switch (item.type)
+	{
+	case ItemType::HP_RECOVERY:
 
-    int heal = 50;
-    if (heal > canheal)
-    {
-        heal = canheal;
-    }
+		if (item.value <= 0 || data.hp >= data.maxHp)
+		{
+			return false;
+		}
 
-    data.hp += heal;
+		data.hp += std::min(item.value, data.maxHp - data.hp);
+		return true;
 
-    std::cout << data.name << "はアイテムを使用した！\n";
-    std::cout << "HPが" << heal << "回復した！\n";
+	case ItemType::MP_RECOVERY:
+
+		if (item.value <= 0)
+		{
+			return false;
+		}
+		data.mp += item.value;
+		return true;
+
+	case ItemType::GET_BUFF:
+
+		if(attackBuffActive)
+		{
+			return false;
+		}
+		attackBuffActive = true;
+
+	case ItemType::GET_DEBUFF:
+
+		if (target == nullptr)
+		{
+			return false;
+		}
+		return target->ApplyDamageDebuff();
+	}
+	return false;
 }
 
 bool Player::Escape() const

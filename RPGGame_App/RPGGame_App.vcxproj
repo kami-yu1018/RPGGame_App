@@ -124,9 +124,12 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Ending.cpp" />
+    <ClCompile Include="BattleView.cpp" />
+    <ClCompile Include="Enemy.cpp" />
+    <ClCompile Include="FieldModel.cpp" />
     <ClCompile Include="Factory.cpp" />
-    <ClCompile Include="FealdModel.cpp" />
     <ClCompile Include="Calculate.cpp" />
+    <ClCompile Include="FieldView.cpp" />
     <ClCompile Include="Player.cpp" />
     <ClCompile Include="InGame.cpp" />
     <ClCompile Include="KeyInput.cpp" />
@@ -138,11 +141,13 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Ending.h" />
-    <ClInclude Include="Factory.h" />
-    <ClInclude Include="FealdModel.h" />
+    <ClInclude Include="BattleView.h" />
+    <ClInclude Include="FieldModel.h" />
     <ClInclude Include="Calculate.h" />
-    <ClInclude Include="GameState.h" />
+    <ClInclude Include="Factory.h" />
+    <ClInclude Include="FieldView.h" />
     <ClInclude Include="InGame.h" />
+    <ClInclude Include="Item.h" />
     <ClInclude Include="KeyInput.h" />
     <ClInclude Include="Menu.h" />
     <ClInclude Include="Result.h" />

@@ -14,4 +14,7 @@ public:
 		: Data(data)
 	{
 	}
+
+	// “G‚ªƒfƒoƒt‚ğó‚¯‚é‚©‚Ç‚¤‚©‚ğ”»’è‚·‚éŠÖ”
+	bool ApplyDamageDebuff();
 };

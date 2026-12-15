@@ -1,18 +1,14 @@
 #pragma once
 
 #include "SceneBase.h"
+#include"GameState.h"
 
-class Title : public SceneBase
+class SceneManager;
+
+class Title : public GameState
 {
 public:
-	//初期化
-	void Init() override;
-	//更新
-	void Update() override;
-	//描画
-	void Draw() override;
-
-	//終了処理
-	void Exit() override;
-
+	void OnEnter(SceneManager* manager);						//	初期化処理
+	void OnUpdate(SceneManager* manager, float deltaTime);		//	更新処理
+	void OnExit(SceneManager* manger);							//	終了処理
 };

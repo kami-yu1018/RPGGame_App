@@ -2,10 +2,21 @@
 //
 
 #include <iostream>
+#include"SceneManager.h"
+#include"Title.h"
+#include<cstdlib>
+#include<ctime>
+
+SceneManager manager(std::make_unique<Title>());
 
 int main()
 {
-    std::cout << "Hello World!\n";
+	srand((unsigned int)time(NULL));
+
+	while (1)
+	{
+		manager.Update(1.0f);
+	}
 }
 
 // プログラムの実行: Ctrl + F5 または [デバッグ] > [デバッグなしで開始] メニュー

@@ -2,6 +2,8 @@
 #include <iostream>
 #include <string>
 #include "PlayerData.h"
+#include "Item.h"
+#include "Enemy.h"
 
 /// <summary>
 /// プレイヤークラス
@@ -29,15 +31,26 @@ public:
 	/// </summary>
 	void MagicAttack();
 
+	/// <summary>
+	/// ダメージを受ける
+	/// </summary>
+	/// <param name="damage">受けるダメージ量</param>
 	void TakeDamage(int damage);
 
 	/// <summary>
 	/// アイテムを使用する
 	/// </summary>
-	void UseItem();
+	bool UseItem(const Item& item, Enemy* target = nullptr);
 
 	/// <summary>
 	/// 回避
 	/// </summary>
 	bool Escape() const;
+
+private:
+
+	/// <summary>
+	/// 攻撃バフが有効かどうか
+	/// </summary>
+	bool attackBuffActive = false;
 };

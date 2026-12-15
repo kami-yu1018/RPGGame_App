@@ -9,7 +9,7 @@ class BattleView
 {
 public:
 
-	int DrawText_PlayerSelect(std::string playerName);
+	void DrawText_PlayerSelect(std::string playerName);
 	void DrawText_Action(std::string playerName, int damage);
 	void DrawText_ItemUse(std::string playerName, const Enemy& enemy, const Item& item);
 	void DrawText(std::string text);

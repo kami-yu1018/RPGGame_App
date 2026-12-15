@@ -1,21 +1,19 @@
 #pragma once
 #include <iostream>
 #include <conio.h>  // _getch() を使うために追加
-#include "FealdModel.h"
 
 // エンディングクラス
 class Ending
 {
 private:
-	// フィールドモデルクラスのインスタンスを作成
-	FealdModel feald;
-	int floor = feald.GetFloor();
+	// 階層
+	int Floor;
 
 	// クリアしたか否か
 	bool Clear;
 public:
 	// コンストラクタ
-	Ending(bool clear);
+	Ending(bool clear, int floor);
 
 	// 踏破階層を表示する
 	void OnEnter();

@@ -1,15 +1,16 @@
 #include "Ending.h"
 
-Ending::Ending(bool clear)
+Ending::Ending(bool clear, int floor)
 {
 	// ˆø”‚ğó‚¯æ‚é
 	Clear = clear;
+	Floor = floor;
 }
 
+// “¥”jŠK‘w‚ğ•\¦‚·‚é
 void Ending::OnEnter()
 {
-	// “¥”jŠK‘w‚ğ•\¦‚·‚é
-	std::cout << "‘æ" << floor << "ŠK‘w‚ğ“¥”j‚µ‚Ü‚µ‚½I\n";
+	std::cout << "‘æ" << Floor << "ŠK‘w‚ğ“¥”j‚µ‚Ü‚µ‚½I\n";
 }
 
 void Ending::OnUpdate(int& mode)
@@ -20,9 +21,9 @@ void Ending::OnUpdate(int& mode)
 	// ƒ^ƒCƒgƒ‹‰æ–Ê‚É‘JˆÚ‚·‚éˆ—‚ğ‚±‚±‚É’Ç‰Á
 }
 
+// I—¹ˆ—
 void Ending::OnExit()
 {
-	// I—¹ˆ—
 	// ‰æ–Ê‚Ì•¶š—ñ‚ğíœ‚·‚é
 	std::system("cls");
 }

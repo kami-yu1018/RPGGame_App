@@ -4,13 +4,19 @@
 
 class BattleModel
 {
-	Player* player;
-	Enemy* enemy;
+	Player* player_;
+	Enemy* enemy_;
+
+	//　デバフが有効かどうかを判定するフラグ
+	bool enemyDamageDebuff = false;
 
 public:
 
 	//　初期化処理
 	void Init(Player* player, Enemy* enemy);
+
+	//　アイテム使用処理
+	bool UseItem(const Item& item);
 
 	//　行動
 	void Act();

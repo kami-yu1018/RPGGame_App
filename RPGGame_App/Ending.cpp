@@ -1,22 +1,28 @@
 #include "Ending.h"
 
+Ending::Ending(bool clear)
+{
+	// 引数を受け取る
+	Clear = clear;
+}
+
 void Ending::OnEnter()
 {
 	// 踏破階層を表示する
 	std::cout << "第" << floor << "階層を踏破しました！\n";
 }
 
-void Ending::OnUpdate(int mode)
+void Ending::OnUpdate(int& mode)
 {
-	// 任意のキー入力でタイトル画面に遷移する
-	// 一旦、１キーを押したときにしておきます
-	if (input == '1')
-	{
-		// タイトル画面に遷移する処理をここに追加
-	}
+	// 任意のキーが押されるまで待つ
+	_getch();
+
+	// タイトル画面に遷移する処理をここに追加
 }
 
 void Ending::OnExit()
 {
 	// 終了処理
+	// 画面の文字列を削除する
+	std::system("cls");
 }

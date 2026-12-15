@@ -1,7 +1,7 @@
 #include "BattleView.h"
 
 //　プレイヤーの名前を入力する関数
-int BattleView::DrawText_PlayerSelect(std::string playerName)
+void BattleView::DrawText_PlayerSelect(std::string playerName)
 {
 	std::cout << "プレイヤーを選んでください" << std::endl << std::endl;
 

@@ -123,6 +123,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="BattleModel.cpp" />
     <ClCompile Include="Ending.cpp" />
     <ClCompile Include="BattleView.cpp" />
     <ClCompile Include="Enemy.cpp" />
@@ -140,6 +141,7 @@
     <ClCompile Include="Title.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="BattleModel.h" />
     <ClInclude Include="Ending.h" />
     <ClInclude Include="BattleView.h" />
     <ClInclude Include="FieldModel.h" />

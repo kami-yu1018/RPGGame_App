@@ -9,4 +9,7 @@ public:
 
 	// ƒ}ƒbƒv•`‰æ
 	void DrawMap(int playerX,int playerY);
+
+	// ŠK‘w“Ë”j‚Ì•`‰æ	
+
 };

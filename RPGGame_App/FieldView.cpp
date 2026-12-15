@@ -13,9 +13,14 @@ void FieldView::DrawMap(int playerX, int playerY)
     {
         for (int x = 0; x < 10; x++)
         {
-            map[playerY][playerX] = 'P';
-
-            std::cout << map[y][x];
+            if (x == playerX && y == playerY)
+            {
+                std::cout << 'P';   // プレイヤーの位置だけP
+            }
+            else
+            {
+                std::cout << fieldmodel.GetMap(x,y);   // それ以外は元のマップ
+            }
         }
         std::cout << std::endl;
     }

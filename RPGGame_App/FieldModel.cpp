@@ -46,3 +46,38 @@ int FieldModel::GetFloor()
 {
     return floor;
 }
+
+// 動く先が壁か判断する
+bool FieldModel::IsWall(int x, int y)const
+{
+    if (x < 0 || x >= 10 || y < 0 || y >= 6) return true;
+    return map[y][x] == '*';
+}
+
+// マップを外に出す
+char FieldModel::GetMap(int x, int y)const
+{
+    return map[y][x];
+}
+
+// プレイヤーの座標を外に出す
+float FieldModel::GetPlayerX()const
+{
+    return playerX;
+}
+float FieldModel::GetPlayerY()const
+{
+    return playerY;
+}
+
+// 座標を更新する
+float FieldModel::SetPlayerX(float x)
+{
+    playerX = x;
+	return playerX;
+}
+float FieldModel::SetPlayerY(float y)
+{
+	playerY = y;
+	return playerY;
+}

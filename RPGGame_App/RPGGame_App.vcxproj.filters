@@ -13,6 +13,7 @@
     <ClCompile Include="SceneManager.cpp" />
     <ClCompile Include="Title.cpp" />
     <ClCompile Include="Enemy.cpp" />
+    <ClCompile Include="FieldView.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="FieldModel.h" />
@@ -30,5 +31,6 @@
     <ClInclude Include="PlayerData.h" />
     <ClInclude Include="Enemy.h" />
     <ClInclude Include="EnemyData.h" />
+    <ClInclude Include="FieldView.h" />
   </ItemGroup>
 </Project>

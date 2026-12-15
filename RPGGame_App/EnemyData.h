@@ -10,4 +10,5 @@ struct EnemyData
 	int def;				// –hŒä
 	int mp;					// MP
 	float eva;				// ‰ñ”ğ
+	int exp;				//	Šl“¾ŒoŒ±’l
 };

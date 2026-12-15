@@ -1,10 +1,12 @@
 #pragma once
-#include "SceneManager.h"
+#include "GameState.h"
 #include <iostream>
 #include <conio.h>  // _getch() を使うために追加
 
+class SceneManager;
+
 // エンディングクラス
-class Ending
+class Ending:public GameState
 {
 private:
 	// 階層

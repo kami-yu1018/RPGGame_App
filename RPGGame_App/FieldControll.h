@@ -2,12 +2,8 @@
 #include"FieldModel.h"
 #include"FieldView.h"
 #include"KeyInput.h"
-#include"SceneBase.h"
-#include"GameState.h"
 
-class SceneManager;
-
-class FieldControll:public GameState
+class FieldControll
 {
 private:
 
@@ -28,9 +24,9 @@ private:
 public:
 
 	// ‰Šú‰»
-	void OnEnter(SceneManager* manager);
+	void Init();
 	// XVˆ—
-	void OnUpdate(SceneManager* manager,float deltaTime);
+	void Update();
 
-	void OnExit(SceneManager* manager);
+	void Exit();
 };

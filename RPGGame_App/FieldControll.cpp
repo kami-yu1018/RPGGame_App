@@ -1,6 +1,6 @@
 #include"FieldControll.h"
 
-void FieldControll::OnEnter(SceneManager* manager)
+void FieldControll::Init()
 {
 	// Å‰‚Éƒ}ƒbƒv‚ğ•`‰æ‚·‚é
 	fieldView.DrawMap(1, 1);
@@ -8,7 +8,7 @@ void FieldControll::OnEnter(SceneManager* manager)
 	IsMove = false;
 }
 
-void FieldControll::OnUpdate(SceneManager* manager, float deltaTime)
+void FieldControll::Update()
 {
 	int input = keyinput.ReadValidKey("WASD");
 
@@ -80,6 +80,6 @@ void FieldControll::OnUpdate(SceneManager* manager, float deltaTime)
 
 }
 
-void FieldControll::OnExit(SceneManager* manager)
+void FieldControll::Exit()
 {
 }

@@ -69,3 +69,15 @@ float FieldModel::GetPlayerY()const
 {
     return playerY;
 }
+
+// À•W‚ğXV‚·‚é
+float FieldModel::SetPlayerX(float x)
+{
+    playerX = x;
+	return playerX;
+}
+float FieldModel::SetPlayerY(float y)
+{
+	playerY = y;
+	return playerY;
+}

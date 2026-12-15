@@ -57,4 +57,8 @@ public:
 	float GetPlayerX()const;
 	float GetPlayerY()const;
 
+	// À•W‚ğXV‚·‚é
+	float SetPlayerX(float x);
+	float SetPlayerY(float y);
+
 };

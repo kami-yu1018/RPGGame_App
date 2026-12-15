@@ -8,12 +8,12 @@ Ending::Ending(bool clear, int floor)
 }
 
 // “¥”jŠK‘w‚ð•\Ž¦‚·‚é
-void Ending::OnEnter()
+void Ending::OnEnter(SceneManager* manager)
 {
 	std::cout << "‘æ" << Floor << "ŠK‘w‚ð“¥”j‚µ‚Ü‚µ‚½I\n";
 }
 
-void Ending::OnUpdate(int& mode)
+void Ending::OnUpdate(SceneManager* manager, float deltaTime)
 {
 	// ”CˆÓ‚ÌƒL[‚ª‰Ÿ‚³‚ê‚é‚Ü‚Å‘Ò‚Â
 	_getch();
@@ -22,7 +22,7 @@ void Ending::OnUpdate(int& mode)
 }
 
 // I—¹ˆ—
-void Ending::OnExit()
+void Ending::OnExit(SceneManager* manager)
 {
 	// ‰æ–Ê‚Ì•¶Žš—ñ‚ðíœ‚·‚é
 	std::system("cls");

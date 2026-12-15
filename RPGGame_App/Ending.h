@@ -1,4 +1,5 @@
 #pragma once
+#include "SceneManager.h"
 #include <iostream>
 #include <conio.h>  // _getch() を使うために追加
 
@@ -16,11 +17,9 @@ public:
 	Ending(bool clear, int floor);
 
 	// 踏破階層を表示する
-	void OnEnter();
+	void OnEnter(SceneManager* manager);
 	// 任意のキー入力でタイトル画面に遷移する
-	// (InGameからResultへの遷移するための変数がまだ用意されていないので
-	//  仮に変数 int mode としておいてます。わかり次第変数名の変更でも行ってください)
-	void OnUpdate(int& mode);
+	void OnUpdate(SceneManager* manager, float deltaTime);
 	// 終了処理
-	void OnExit();
+	void OnExit(SceneManager* manager);
 };

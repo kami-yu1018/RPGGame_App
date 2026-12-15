@@ -3,12 +3,13 @@
 #include<conio.h>
 
 #include"SceneManager.h"
+#include"FieldControll.h"
 
 /// <summary>
 /// 初期化処理
 /// </summary>
 /// <param name="manger"></param>
-void Title::OnEnter(SceneManager* manger)
+void Title::OnEnter(SceneManager* manager)
 {
 	//	タイトルを表示
 	std::cout << "ここにタイトルを表示\n";
@@ -19,16 +20,14 @@ void Title::OnEnter(SceneManager* manger)
 /// </summary>
 /// <param name="manger"></param>
 /// <param name="deltaTime"></param>
-void Title::OnUpdate(SceneManager* manger,float deltaTime)
+void Title::OnUpdate(SceneManager* manager,float deltaTime)
 {
 	//	任意のキー入力で次のシーンへ遷移
 	if (_kbhit())
 	{
 		int ch = _getch();
 		//	ここに遷移処理を入れる
-
-		//	いったん動作確認のためテキストを表示させています
-		std::cout << "次の画面へ遷移\n";
+		manager->ChangeState(std::make_unique<FieldControll>());
 	}
 
 }
@@ -37,7 +36,7 @@ void Title::OnUpdate(SceneManager* manger,float deltaTime)
 /// 終了処理
 /// </summary>
 /// <param name="manger"></param>
-void Title::OnExit(SceneManager* manger)
+void Title::OnExit(SceneManager* manager)
 {
 	std::system("cls");
 }

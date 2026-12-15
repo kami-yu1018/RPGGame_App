@@ -1,4 +1,8 @@
 #include "Ending.h"
+#include"Title.h"
+#include"SceneManager.h"
+
+#include<conio.h>
 
 Ending::Ending(bool clear, int floor)
 {
@@ -16,9 +20,14 @@ void Ending::OnEnter(SceneManager* manager)
 void Ending::OnUpdate(SceneManager* manager, float deltaTime)
 {
 	// 任意のキーが押されるまで待つ
-	_getch();
+	int ch = _getch();
 
 	// タイトル画面に遷移する処理をここに追加
+	if (ch)
+	{
+		manager->ChangeState(std::make_unique<Title>());
+	}
+	
 }
 
 // 終了処理

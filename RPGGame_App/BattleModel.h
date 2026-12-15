@@ -7,6 +7,7 @@ class BattleModel
 	Player* player_;
 	Enemy* enemy_;
 
+	//　デバフが有効かどうかを判定するフラグ
 	bool enemyDamageDebuff = false;
 
 public:

@@ -75,6 +75,12 @@ void BattleView::DrawText_Dead(std::string playerName)
 	std::cout << playerName << "‚Í“|‚ê‚½..." << std::endl << std::endl;
 }
 
+//@“G‚ª“|‚ê‚½‚±‚Æ‚ð•\Ž¦‚·‚éŠÖ”
+void BattleView::DrawText_EnemyDead(std::string enemyName)
+{
+	std::cout << enemyName << "‚Í“|‚ê‚½I" << std::endl << std::endl;
+}
+
 //@í“¬Œ‹‰Ê‚ð•\Ž¦‚·‚éŠÖ”
 void BattleView::DrawText_BattleResult(bool isPlayerAlive, bool isEnemyAlive)
 {

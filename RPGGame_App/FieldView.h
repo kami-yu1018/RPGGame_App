@@ -3,19 +3,10 @@
 
 class FieldView
 {
-    char map[6][11] =
-    {
-        "**********",
-        "*  *G    *",
-        "*  * **  *",
-        "*     *  *",
-        "*** *    *",
-        "**********"
-    };
+	FieldModel fieldmodel; // フィールドモデルのインスタンス
 
 public:
 
 	// マップ描画
 	void DrawMap(int playerX,int playerY);
-
 };

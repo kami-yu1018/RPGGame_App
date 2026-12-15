@@ -5,6 +5,19 @@ class FieldModel
 {
 private:
 
+	char map[6][11] =
+	{
+		"**********",
+		"*  *G    *",
+		"*  * **  *",
+		"*     *  *",
+		"*** *    *",
+		"**********"
+	};
+
+	float playerX = 2;
+	float playerY = 2;
+
 	// 現在の階層
 	int floor;
 
@@ -33,5 +46,15 @@ public:
 
 	// 現在の階層を取得
 	int GetFloor();
+
+	// 動く先が壁かどうか判断する
+	bool IsWall(int x, int y)const;
+
+	// プレイヤーのマップを外に出す
+	char GetMap(int x, int y)const;
+
+	// プレイヤーの座標を外に出す
+	float GetPlayerX()const;
+	float GetPlayerY()const;
 
 };

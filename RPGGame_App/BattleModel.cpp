@@ -1,11 +1,20 @@
 #include "BattleModel.h"
 #include "Calculate.h"
 
-// 初期化処理
-void BattleModel::Init(Player* player, Enemy* enemy)
+#include"Factory.h"
+
+
+void BattleModel::PlayerInit(int player_ID)
 {
-	player_ = player;
-	enemy_ = enemy;
+    player_ .reset(Factory::CreatePlayer(player_ID));
+}
+
+void BattleModel::EnemyInit()
+{
+    int enemyKindRand = rand() % 9;
+
+    enemy_.reset(Factory::CreateEnemy(enemyKindRand + 1));
+
 }
 
 //　アイテム使用処理
@@ -31,7 +40,7 @@ bool BattleModel::UseItem(const Item& item)
     }
 
 	//　プレイヤーがアイテムを使用する
-    return player_->UseItem(item, enemy_);
+    return player_->UseItem(item, enemy_.get());
 }
 
 // 行動処理
@@ -106,4 +115,14 @@ void BattleModel::End()
     player_ = nullptr;
     enemy_ = nullptr;
     enemyDamageDebuff = false;
+}
+
+Player BattleModel::GetPlayer(int player_ID)
+{
+    return *player_;
+}
+
+Enemy BattleModel::GetEnemy()
+{
+    return *enemy_;
 }

@@ -4,16 +4,28 @@
 
 class BattleModel
 {
-	Player* player_;
-	Enemy* enemy_;
+	std::unique_ptr<Player>player_;
+	std::unique_ptr<Enemy>enemy_;
 
 	//　デバフが有効かどうかを判定するフラグ
 	bool enemyDamageDebuff = false;
 
+	//	プレイヤーを指定する変数
+	enum
+	{
+		STEAV,
+		ALEX
+	};
+
+	
+
 public:
 
-	//　初期化処理
-	void Init(Player* player, Enemy* enemy);
+	//	プレイヤー初期生成
+	void PlayerInit(int player_ID);
+
+	//	敵生成処理
+	void EnemyInit();
 
 	//　アイテム使用処理
 	bool UseItem(const Item& item);
@@ -29,4 +41,9 @@ public:
 
 	//　戦闘終了処理
 	void End();
+
+	//	プレイヤーの状態を取得
+	Player GetPlayer(int player_ID);
+	//	敵の状態を取得
+	Enemy GetEnemy();
 };

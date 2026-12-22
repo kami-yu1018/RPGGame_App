@@ -6,14 +6,14 @@
 
 void BattleModel::PlayerInit(int player_ID)
 {
-    player_ = std::make_unique<Player>(Factory::CreatePlayer(player_ID));
+    player_ .reset(Factory::CreatePlayer(player_ID));
 }
 
 void BattleModel::EnemyInit()
 {
     int enemyKindRand = rand() % 9;
 
-    enemy_ = std::make_unique<Enemy>(Factory::CreateEnemy(enemyKindRand + 1));
+    enemy_.reset(Factory::CreateEnemy(enemyKindRand + 1));
 
 }
 

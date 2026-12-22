@@ -30,8 +30,5 @@ public:
 
     void OnUpdate(SceneManager* manger, float deltaTime);
 
-    // í“¬‚ªI—¹‚µ‚½‚ç true ‚ğ•Ô‚·B
-    bool Update();
-
     void OnExit(SceneManager*manager);
 };

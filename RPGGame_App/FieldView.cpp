@@ -1,12 +1,12 @@
 #include"FieldView.h"
 #include <iostream>
 
-void FieldView::DrawMap(int playerX, int playerY)
+void FieldView::DrawMap(const FieldModel& model, int playerX, int playerY)
 {
     // Å‰‚É‘S•”ƒNƒŠƒA
     std::system("cls");
 
-	std::cout << "Œ»İ‚ÌŠK‘w‚ğ•`‰æ‚µ‚Ü‚·B" << std::endl;
+	std::cout << model.GetFloor() << "‰ñ‘w‚Å‚·" << std::endl;
 
     // ƒ}ƒbƒv•`‰æˆ—
     for (int y = 0; y < 6; y++)

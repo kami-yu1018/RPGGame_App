@@ -4,9 +4,6 @@
 // ‰Šú‰»
 void FieldModel::Initialize()
 {
-    // Å‰‚ÌŠK‘w‚ğ1ŠK‚É‚·‚é
-    floor = 1;
-    
     // “G‚Æ‰ï‚¤Šm—¦
     isEncoun = 20;
 
@@ -42,7 +39,7 @@ bool FieldModel::CheckEncounter()
 }
 
 // Œ»İ‚ÌŠK‘w‚ğæ“¾
-int FieldModel::GetFloor()
+int FieldModel::GetFloor()const
 {
     return floor;
 }

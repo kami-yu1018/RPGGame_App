@@ -1,16 +1,25 @@
 #pragma once
+#include "FieldModel.h"
+#include "KeyInput.h"
+#include "GameState.h"
 
-#include "SceneBase.h"
-class Result : public SceneBase
+class SceneManager;
+
+class Result : public GameState
 {
-public:
-	//初期化
-	void Init() override;
-	//更新
-	void Update() override;
-	//描画
-	void Draw() override;
+private:
+	// インスタンス
+	FieldModel floor;
+	KeyInput key;
 
-	//終了処理
-	void Exit() override;
+	// 現在の階層
+	int Floor = floor.GetFloor();
+	
+	// １・２キーが入力されたら
+	char input = key.ReadValidKey("12");
+
+public:
+	void OnEnter(SceneManager* manager);					// 文字
+	void OnUpdate(SceneManager* manager, float deltaTime);	// キー入力
+	void OnExit(SceneManager* manager);						// 終了処理
 };

@@ -1,5 +1,5 @@
 #include "BattleControll.h"
-#include"SceneManager.h"
+
 
 #include <string>
 
@@ -8,12 +8,12 @@ BattleControll::BattleControll(int player_ID)
     pID = player_ID;
     model_.PlayerInit(pID);
 }
-void BattleControll::OnEnter(SceneManager* manager)
+void BattleControll::OnEnter()
 {
     model_.EnemyInit();
 }
 
-void BattleControll::OnUpdate(SceneManager* manager,float deltaTime)
+void BattleControll::OnUpdate()
 {
     std::unique_ptr<Player>player_;
     player_ = std::make_unique<Player>(model_.GetPlayer(pID));
@@ -68,7 +68,7 @@ void BattleControll::OnUpdate(SceneManager* manager,float deltaTime)
 
 }
 
-void BattleControll::OnExit(SceneManager*manager)
+void BattleControll::OnExit()
 {
     model_.End();
     finished_ = false;

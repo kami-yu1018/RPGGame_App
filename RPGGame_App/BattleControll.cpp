@@ -54,11 +54,13 @@ void BattleControll::OnUpdate()
     if (playerDead)
     {
         view_.DrawText_Dead(player_->data.name);
+        battleState = 1;
     }
 
     if (enemyDead)
     {
         view_.DrawText_EnemyDead(enemy_->Data.name);
+        battleState = 2;
     }
 
     view_.DrawText_BattleResult(!playerDead, !enemyDead);
@@ -72,4 +74,9 @@ void BattleControll::OnExit()
 {
     model_.End();
     finished_ = false;
+}
+
+int BattleControll::BattleEnd()
+{
+    return battleState;
 }

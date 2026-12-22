@@ -20,6 +20,9 @@ private:
 	FieldView fieldView;
 	// キー入力クラスのインスタンス
 	KeyInput keyinput;
+	
+	bool encount;	//	エンカウントしているかどうか
+	int map_level = 0;
 
 public:
 
@@ -29,4 +32,7 @@ public:
 	void Update();
 
 	void Exit();
+
+	bool Encount();
+	int GetLevel();
 };

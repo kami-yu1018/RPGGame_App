@@ -3,7 +3,7 @@
 #include<conio.h>
 
 #include"SceneManager.h"
-#include"FieldControll.h"
+#include"InGame.h"
 
 /// <summary>
 /// ‰Šú‰»ˆ—
@@ -27,7 +27,7 @@ void Title::OnUpdate(SceneManager* manager,float deltaTime)
 	{
 		int ch = _getch();
 		//	‚±‚±‚É‘JˆÚˆ—‚ð“ü‚ê‚é
-		manager->ChangeState(std::make_unique<FieldControll>());
+		manager->ChangeState(std::make_unique<InGame>());
 	}
 
 }

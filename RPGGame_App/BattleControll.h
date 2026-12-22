@@ -21,6 +21,9 @@ class BattleControll
 
     int pID;
 
+    //  生死状態を見るよう
+    int battleState = 0;
+
 public:
 
     //  コンストラクタ
@@ -31,4 +34,6 @@ public:
     void OnUpdate();
 
     void OnExit();
+
+    int BattleEnd();
 };

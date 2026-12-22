@@ -6,6 +6,8 @@ void FieldControll::Init()
 	fieldView.DrawMap(fieldModel, 1, 1);
 
 	IsMove = false;
+	encount = false;
+	map_level = 0;
 }
 
 void FieldControll::Update()
@@ -32,7 +34,7 @@ void FieldControll::Update()
 		else if (input == 'A')
 		{
 			IsMove = true;
-			inNextX = fieldModel.GetPlayerX() - 1;;
+			inNextX = fieldModel.GetPlayerX() - 1;
 			inNextY = fieldModel.GetPlayerY();
 		}
 		else if (input == 'D')
@@ -61,6 +63,7 @@ void FieldControll::Update()
 
 			// 階層を次へ
 			fieldModel.move();
+			map_level++;
 
 			// 先にプレイヤーをもとの位置に戻す
 			fieldModel.SetPlayerX(1);
@@ -81,6 +84,7 @@ void FieldControll::Update()
 			if (fieldModel.CheckEncounter() == true)
 			{
 				std::cout << "敵と遭遇しました。" << std::endl;
+				encount = true;
 			}
 		}
 	}
@@ -96,4 +100,14 @@ void FieldControll::Update()
 
 void FieldControll::Exit()
 {
+}
+
+bool FieldControll:: Encount()
+{
+	return encount;
+}
+
+int FieldControll::GetLevel()
+{
+	return map_level;
 }

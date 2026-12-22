@@ -20,7 +20,7 @@ const EnemyData Factory::EnemyTable[] =
 //	プレイヤーデータテーブルの定義
 const PlayerData Factory::PlayerTable[] =
 {
-	{1, "剣士", 150, 150, 25, 15, 25, 20, 0.05f },
+	{ 1, "剣士", 150, 150, 25, 15, 25, 20, 0.05f },
 	{ 2, "魔法使い", 100, 100, 35, 5, 35, 100, 0.05f }
 };
 

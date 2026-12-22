@@ -4,6 +4,9 @@
 
 #include"SceneManager.h"
 #include"FieldControll.h"
+#include "Player.h"
+#include "PlayerSelect.h"
+#include "Factory.h"
 
 /// <summary>
 /// 初期化処理
@@ -25,10 +28,34 @@ void Title::OnUpdate(SceneManager* manager,float deltaTime)
 	//	任意のキー入力で次のシーンへ遷移
 	if (_kbhit())
 	{
-		int ch = _getch();
-		//	ここに遷移処理を入れる
-		manager->ChangeState(std::make_unique<FieldControll>());
+		return;
 	}
+		
+	int ch = _getch();
+	
+	PlayerSelect playerSelect;
+	int playerID = 0;
+
+	std::cout << "プレイヤーを選択してください。\n";
+	std::cout << "1. 剣士\n";
+	std::cout << "2. 魔法使い\n\n";
+
+	//	プレイヤー選択
+	if (!playerSelect.SelectPlayer(playerID))
+	{
+		return;
+	}
+
+	std::unique_ptr<Player> player(Factory::CreatePlayer(playerID));
+
+	if (!player)
+    {
+        std::cout << "プレイヤーデータが見つかりませんでした。\n";
+        return;
+    }
+
+	//	ここに遷移処理を入れる
+	manager->ChangeState(std::make_unique<FieldControll>());
 
 }
 

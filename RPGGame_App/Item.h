@@ -1,21 +1,17 @@
 #pragma once
-#include <string>
+#include"ItemData.h"
 
-//　/ アイテムの種類
-enum class ItemType
-{
-	HP_RECOVERY,
-	MP_RECOVERY,
-	GET_WEAPON,
-	GET_MAGIC,
-	GET_BUFF,
-	GET_DEBUFF
-};
 
-//　アイテムの構造体
-struct Item
+class Item
 {
-	std::string name;
-	ItemType type;
-	int value;
+private:
+
+	// アイテムのデータテーブルの定義
+	static const ItemData ItemTable[];
+
+public:
+
+	// アイテムのデータを取得する関数
+	static ItemData GetItem(int ID);
+
 };

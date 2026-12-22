@@ -6,7 +6,7 @@ void FieldView::DrawMap(const FieldModel& model, int playerX, int playerY)
     // Å‰‚É‘S•”ƒNƒŠƒA
     std::system("cls");
 
-	std::cout << model.GetFloor() << "‰ñ‘w‚Å‚·" << std::endl;
+	std::cout << model.GetFloor() << "ŠK‘w‚Å‚·" << std::endl;
 
     // ƒ}ƒbƒv•`‰æˆ—
     for (int y = 0; y < 6; y++)

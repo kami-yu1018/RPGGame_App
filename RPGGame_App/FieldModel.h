@@ -19,7 +19,7 @@ private:
 	float playerY = 2;
 
 	// Œ»İ‚ÌŠK‘w
-	int floor;
+	int floor = 1;
 
 	// Å‘åŠK‘wA“r’†‚Å•Ï‚í‚ç‚È‚¢‚æ‚¤‚Éconst‚Å’è‹`
 	const int MAX_FLOOR = 10;
@@ -45,7 +45,7 @@ public:
 	bool CheckEncounter();
 
 	// Œ»İ‚ÌŠK‘w‚ğæ“¾
-	int GetFloor();
+	int GetFloor()const;
 
 	// “®‚­æ‚ª•Ç‚©‚Ç‚¤‚©”»’f‚·‚é
 	bool IsWall(int x, int y)const;

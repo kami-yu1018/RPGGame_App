@@ -1,14 +1,14 @@
 #include"FieldControll.h"
 
-void FieldControll::OnEnter(SceneManager* manager)
+void FieldControll::Init()
 {
 	// 最初にマップを描画する
-	fieldView.DrawMap(1, 1);
+	fieldView.DrawMap(fieldModel, 1, 1);
 
 	IsMove = false;
 }
 
-void FieldControll::OnUpdate(SceneManager* manager, float deltaTime)
+void FieldControll::Update()
 {
 	int input = keyinput.ReadValidKey("WASD");
 
@@ -50,15 +50,29 @@ void FieldControll::OnUpdate(SceneManager* manager, float deltaTime)
 		fieldModel.SetPlayerX(inNextX);
 		fieldModel.SetPlayerY(inNextY);
 		// マップを更新して
-		fieldView.DrawMap(inNextX, inNextY);
+		fieldView.DrawMap(fieldModel,inNextX, inNextY);
 		// また動けるモードにする
 		IsMove = false;
 
 		// 動けた場合、もしついたところがゴールだったら階層突破とする
 		if (fieldModel.GetMap(inNextX, inNextY) == 'G')
 		{
-			fieldModel.Initialize();
 			std::cout << "階層を踏破しました。" << std::endl;
+
+			// 階層を次へ
+			fieldModel.move();
+
+			// 先にプレイヤーをもとの位置に戻す
+			fieldModel.SetPlayerX(1);
+			fieldModel.SetPlayerY(1);
+
+			// 次の移動計算用にも戻しておく
+			inNextX = 1;
+			inNextY = 1;
+
+			// マップを更新して
+			fieldView.DrawMap(fieldModel, fieldModel.GetPlayerX(), fieldModel.GetPlayerY());
+			
 		}
 		else
 		{
@@ -80,6 +94,6 @@ void FieldControll::OnUpdate(SceneManager* manager, float deltaTime)
 
 }
 
-void FieldControll::OnExit(SceneManager* manager)
+void FieldControll::Exit()
 {
 }

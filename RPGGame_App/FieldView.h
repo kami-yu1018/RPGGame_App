@@ -8,7 +8,7 @@ class FieldView
 public:
 
 	// ƒ}ƒbƒv•`‰æ
-	void DrawMap(int playerX,int playerY);
+	void DrawMap(const FieldModel& model, int playerX,int playerY);
 
 	// ŠK‘w“Ë”j‚Ì•`‰æ	
 

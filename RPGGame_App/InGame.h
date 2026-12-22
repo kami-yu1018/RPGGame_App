@@ -3,7 +3,7 @@
 #include "SceneBase.h"
 #include"FieldControll.h"
 
-class SceneManger;
+class SceneManager;
 
 class InGame :public GameState
 {

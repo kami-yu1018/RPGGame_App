@@ -16,4 +16,6 @@ public:
 	void DrawText_Dead(std::string playerName);
 	void DrawText_EnemyDead(std::string enemyName);
 	void DrawText_BattleResult(bool isPlayerAlive, bool isEnemyAlive);
+	void DrawText_Command(int player_ID);
+
 };

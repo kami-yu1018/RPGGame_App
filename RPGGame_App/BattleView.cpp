@@ -25,6 +25,31 @@ void BattleView::DrawText_PlayerSelect(std::string playerName)
 	std::cout << "あなたは" << playerName << "を選びました" << std::endl << std::endl;
 }
 
+
+
+// 戦闘コマンドを表示する関数
+void BattleView::DrawText_Command(int player_ID)
+{
+	std::cout << "行動を選択してください" << std::endl << std::endl;
+
+	switch (player_ID)
+	{
+	case 1:
+		std::cout << "１：剣攻撃" << std::endl;
+		break;
+
+	case 2:
+		std::cout << "１：魔法攻撃" << std::endl;
+		break;
+	}
+
+	std::cout << "２：アイテム" << std::endl;
+	std::cout << "３：逃げる" << std::endl;
+
+	std::cout << "番号を入力してください：";
+}
+
+
 //　戦闘中のアクションを表示する関数
 void BattleView::DrawText_Action(std::string playerName, int damage)
 {

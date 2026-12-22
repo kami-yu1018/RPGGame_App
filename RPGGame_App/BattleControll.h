@@ -21,6 +21,16 @@ class BattleControll
 
     int pID;
 
+
+    // コマンド選択処理
+    bool SelectCommand();
+
+    // HP表示処理
+    void DrawHP();
+
+    // 戦闘終了判定
+    void CheckBattleEnd();
+
 public:
 
     //  コンストラクタ
@@ -31,4 +41,7 @@ public:
     void OnUpdate();
 
     void OnExit();
+
+    // 戦闘終了状態の取得
+    bool IsFinished() const;
 };

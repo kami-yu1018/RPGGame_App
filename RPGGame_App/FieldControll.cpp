@@ -32,7 +32,7 @@ void FieldControll::OnUpdate(SceneManager* manager, float deltaTime)
 		else if (input == 'A')
 		{
 			IsMove = true;
-			inNextX = fieldModel.GetPlayerX() - 1;
+			inNextX = fieldModel.GetPlayerX() - 1;;
 			inNextY = fieldModel.GetPlayerY();
 		}
 		else if (input == 'D')

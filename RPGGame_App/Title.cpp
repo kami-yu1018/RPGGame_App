@@ -38,12 +38,11 @@ void Title::OnUpdate(SceneManager* manager,float deltaTime)
 
 	std::cout << "プレイヤーを選択してください。\n";
 	std::cout << "1. 剣士\n";
-	std::cout << "2. 魔法使い\n";
+	std::cout << "2. 魔法使い\n\n";
 
 	//	プレイヤー選択
 	if (!playerSelect.SelectPlayer(playerID))
 	{
-		std::cout << "任意のキーを押して、もう一度選んでください。\n";
 		return;
 	}
 

@@ -66,6 +66,7 @@ void BattleModel::Act()
     {
         int damage = playerAttack.damage;
 
+		//　敵にデバフが適用されている場合はダメージを1.5倍にする
         if (enemyDamageDebuff)
         {
             damage += damage / 2;
@@ -87,6 +88,7 @@ void BattleModel::Act()
         0
     );
 
+	//　敵が回避しなかった場合はダメージを与える
     if (!enemyAttack.eversionRate)
     {
         player_->data.hp = std::max(

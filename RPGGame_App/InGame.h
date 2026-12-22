@@ -1,18 +1,19 @@
 #pragma once
 
 #include "SceneBase.h"
+#include"FieldControll.h"
 
-class InGame : public SceneBase
+class SceneManager;
+
+class InGame :public GameState
 {
-public:
-	//初期化
-	void Init() override;
-	//更新
-	void Update() override;
-	//描画
-	void Draw() override;
-	
-	//終了処理
-	void Exit() override;
+	FieldControll field;
 
+	//	バトル状態かどうか
+	bool inBattle = false;
+
+public:
+	void OnEnter(SceneManager* manager)override;
+	void OnUpdate(SceneManager* manager, float deltaTime) override;
+	void OnExit(SceneManager* manager)override;
 };

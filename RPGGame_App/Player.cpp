@@ -2,7 +2,6 @@
 #include <algorithm>
 #include <cstdlib>
 
-
 void Player::SwordAttack()
 {
 	std::cout << data.name << "‚ÌŒ•UŒ‚I" << std::endl;

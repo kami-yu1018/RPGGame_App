@@ -140,6 +140,7 @@
     <ClCompile Include="RPGGame_App.cpp" />
     <ClCompile Include="SceneManager.cpp" />
     <ClCompile Include="Title.cpp" />
+    <ClCompile Include="PlayerSelect.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="FieldControll.h" />
@@ -159,6 +160,7 @@
     <ClInclude Include="SceneBase.h" />
     <ClInclude Include="SceneManager.h" />
     <ClInclude Include="Title.h" />
+    <ClInclude Include="PlayerSelect.h" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Player.h" />
